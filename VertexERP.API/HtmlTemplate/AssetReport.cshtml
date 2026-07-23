@@ -1,0 +1,115 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Asset Report</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-size: 12pt;
+        }
+
+        .container {
+            padding: 20mm 20mm 0 20mm;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .content {
+            text-align: left;
+        }
+
+            .content h2 {
+                text-align: center;
+                margin-bottom: 10px;
+            }
+
+            .content p {
+                margin: 5px 0;
+            }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0;
+            page-break-inside: auto;
+        }
+
+        table, th, td {
+            border: 1px solid black;
+        }
+
+        th, td {
+            padding: 6px;
+            text-align: left;
+        }
+
+        thead {
+            display: table-header-group;
+        }
+        tfoot{
+            display: table-footer-group;
+        }
+
+        tr {
+            page-break-inside: avoid;
+        }
+
+
+        .signature-section {
+            margin-top: 10px;
+        }
+
+            .signature-section p {
+                margin: 0;
+            }
+
+        .signature-line {
+            border-top: 1px dotted black;
+            width: 200px;
+            margin-top: 5px;
+        }
+
+        .page-break {
+            page-break-before: always;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="content">
+            <div style="display: flex; justify-content: center; gap: 30px;">
+                <img src="cid:logo" alt="CAN Logo" style="width:100px;height:70px;margin-right:20px">
+                <h1 style="margin: 0 0 30px 0;">Cricket Association of Nepal<br>Mulpani-6, Kathmandu</h1>
+            </div>
+            <h2 style="text-align:center">Asset Report</h2> <p style="text-align:end">Export Date : {{Date}}</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>SN.</th>
+                        <th>Name</th>
+                        <th>Quantity</th>
+                        <th>Unit Price</th>
+                        <th>Balance</th>
+                        <th>Description</th>
+                        <th>Type</th>
+                        <th>Purchase Date</th>
+                        <th>Warrenty Expire Date</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {{TableRows}}
+                </tbody>
+            </table>
+            <br />
+            <div class="signature-section">
+                <p>Name : {{User}}</p>
+                <p>Designation : {{Role}}</p>                
+            </div>
+        </div>
+    </div>
+</body>
+</html>

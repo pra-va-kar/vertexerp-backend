@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34330.188
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "VertexERP.API", "VertexERP.API\VertexERP.API.csproj", "{14019B30-2795-4FD0-BF96-A377A1C34D96}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "VertexERP.Domain", "VertexERP.Domain\VertexERP.Domain.csproj", "{361824CA-3130-4D17-B0C8-C6F40F85EBAB}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "VertexERP.Common", "VertexERP.Common\VertexERP.Common.csproj", "{13278745-5CDB-4EC7-A831-6D966BCB031A}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "VertexERP.Service", "VertexERP.Service\VertexERP.Service.csproj", "{B77BA5F3-8A4B-40CC-BDF6-6185DAD286FE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{14019B30-2795-4FD0-BF96-A377A1C34D96}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{14019B30-2795-4FD0-BF96-A377A1C34D96}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{14019B30-2795-4FD0-BF96-A377A1C34D96}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{14019B30-2795-4FD0-BF96-A377A1C34D96}.Release|Any CPU.Build.0 = Release|Any CPU
+		{361824CA-3130-4D17-B0C8-C6F40F85EBAB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{361824CA-3130-4D17-B0C8-C6F40F85EBAB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{361824CA-3130-4D17-B0C8-C6F40F85EBAB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{361824CA-3130-4D17-B0C8-C6F40F85EBAB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{13278745-5CDB-4EC7-A831-6D966BCB031A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{13278745-5CDB-4EC7-A831-6D966BCB031A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{13278745-5CDB-4EC7-A831-6D966BCB031A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{13278745-5CDB-4EC7-A831-6D966BCB031A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B77BA5F3-8A4B-40CC-BDF6-6185DAD286FE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B77BA5F3-8A4B-40CC-BDF6-6185DAD286FE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B77BA5F3-8A4B-40CC-BDF6-6185DAD286FE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B77BA5F3-8A4B-40CC-BDF6-6185DAD286FE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {402C844C-EB40-40D9-977C-2197047FAB40}
+	EndGlobalSection
+EndGlobal

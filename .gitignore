@@ -1,0 +1,24 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+VertexERP.API/obj
+VertexERP.API/*.txt
+VertexERP.API/bin/Debug/net8.0
+.vs
+/VertexERP.Common/obj/Debug/net8.0
+/VertexERP.Common/bin/Debug/net8.0
+/VertexERP.Common/obj
+/VertexERP.Domain/obj/Debug/net8.0
+/VertexERP.Domain/bin/Debug/net8.0
+/VertexERP.Domain/obj
+/VertexERP.API.API/Logs
+/VertexERP.API/Logs
+/VertexERP.Service/obj
+/VertexERP.Service/bin/Debug/net8.0
+/VertexERP.API/bin/Release/net8.0
+/VertexERP.Common/bin/Release/net8.0
+/VertexERP.Domain/bin/Release/net8.0
+/VertexERP.Service/bin/Release/net8.0
+/VertexERP.Domain/obj/Debug/net8.0
+/VertexERP.Domain/obj
+/VertexERP.API/.config

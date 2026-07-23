@@ -1,0 +1,109 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <InvariantGlobalization>false</InvariantGlobalization>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Remove="HtmlTemplate\RFQtemplate.cshtml" />
+    <Content Remove="wwwroot\Image\canlogo.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <COMReference Include="AXIMAGELib">
+      <VersionMinor>0</VersionMinor>
+      <VersionMajor>1</VersionMajor>
+      <Guid>4fed1ac3-6cf3-11d6-bb83-9fdd9223647d</Guid>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>false</Isolated>
+      <EmbedInteropTypes>true</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="RealSvrOcxTcpLib">
+      <VersionMinor>0</VersionMinor>
+      <VersionMajor>1</VersionMajor>
+      <Guid>86683a0c-a3fa-4412-b044-51b918dbee5c</Guid>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>false</Isolated>
+      <EmbedInteropTypes>true</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="zkemkeeper">
+      <VersionMinor>0</VersionMinor>
+      <VersionMajor>1</VersionMajor>
+      <Guid>fe9ded34-e159-408e-8490-b720a5e632c7</Guid>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>false</Isolated>
+      <EmbedInteropTypes>true</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="HtmlTemplate\RFQtemplate.cshtml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="12.0.0" />
+    <PackageReference Include="AutoMapper.Extensions.Microsoft.DependencyInjection" Version="12.0.0" />
+    <PackageReference Include="AWSSDK.Extensions.NETCore.Setup" Version="3.7.300" />
+    <PackageReference Include="GitInfo" Version="3.3.4">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.4" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.4" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.4">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Select.HtmlToPdf.NetCore" Version="23.2.0" />
+    <PackageReference Include="Serilog.AspNetCore" Version="8.0.1" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.4.0" />
+    <PackageReference Include="Swashbuckle.AspNetCore.Annotations" Version="6.8.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\VertexERP.Service\VertexERP.Service.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="wwwroot\Image\canlogo.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="VertexERP.Service">
+      <HintPath>..\VertexERP.Service\bin\Debug\net8.0\VertexERP.Service.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Employee\" />
+  </ItemGroup>
+
+  <Target Name="CopyBiometricFiles" AfterTargets="Publish">
+	<ItemGroup>
+		<BiometricFiles Include="$(MSBuildProjectDirectory)\Biometric\**\*" />
+    </ItemGroup>
+    <Copy SourceFiles="@(BiometricFiles)" DestinationFolder="$(PublishDir)%(RecursiveDir)" SkipUnchangedFiles="true" />
+  </Target>
+	<Target Name="CopyEmailTemplates" AfterTargets="Publish">
+		<ItemGroup>
+			<EmailTemplates Include="$(MSBuildProjectDirectory)\EmailTemplates\**\*" />
+		</ItemGroup>
+		<Copy SourceFiles="@(EmailTemplates)" DestinationFolder="$(PublishDir)EmailTemplates\%(RecursiveDir)" SkipUnchangedFiles="true" />
+	</Target>
+	<Target Name="CopyEmployeeFiles" AfterTargets="Publish">
+		<ItemGroup>
+			<EmployeeFiles Include="$(MSBuildProjectDirectory)\Employee\**\*" />
+		</ItemGroup>
+		<Copy SourceFiles="@(EmployeeFiles)" DestinationFolder="$(PublishDir)Employee\%(RecursiveDir)" SkipUnchangedFiles="true" />
+	</Target>
+
+
+
+</Project>

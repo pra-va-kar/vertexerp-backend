@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Request for Proposal (RFP)</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-size: 12pt;
+        }
+
+        .container {
+            padding: 20mm 20mm 0 20mm;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .content {
+            text-align: left;
+        }
+
+            .content h2 {
+                text-align: center;
+                margin-bottom: 10px;
+            }
+
+            .content p {
+                margin: 5px 0;
+            }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0;
+        }
+
+        table, th, td {
+            border: 1px solid black;
+        }
+
+        th, td {
+            padding: 6px;
+            text-align: left;
+        }
+
+        .signature-section {
+            margin-top: 10px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .signature-block {
+            display: flex;
+            flex-direction: column;
+        }
+
+            .signature-block h4 {
+                margin-bottom: 5px;
+            }
+
+            .signature-block ul {
+                list-style-type: none;
+                padding: 0;
+                margin: 0;
+            }
+
+            .signature-block li {
+                display: flex;
+                justify-content: space-between;
+                margin-bottom: 5px;
+            }
+
+                .signature-block li span {
+                    flex-shrink: 0;
+                    white-space: nowrap;
+                }
+
+        .signature-line {
+            border-top: 1px dotted black;
+            width: 200px;
+            margin-top: 5px;
+        }
+
+        .page-break {
+            page-break-before: always;
+        }
+
+        .container:first-of-type .page-break {
+            page-break-before: auto;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="content">
+            <div style="display: flex; justify-content: center; gap: 30px;">
+                <img src="cid:logo" alt="CAN Logo" style="width:130px;height:100px;margin-right:20px">
+                <h1 style="margin: 0 0 30px 0;">Cricket Association of Nepal<br>Mulpani-6, Kathmandu<br>Request for Quotation (RFQ) Form</h1>
+            </div>
+            <p>Dear Vendor,</p>
+            <p>Cricket Association of Nepal (CAN) is seeking eligible suppliers to provide the best price quote for the following items:</p>
+            <h4>Goods Specification:</h4>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Item #</th>
+                        <th>Description/Specifications</th>
+                        <th>Unit Type</th>
+                        <th>Quantity</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {{TableRows}}
+                </tbody>
+            </table>
+            <p>Please be informed that the quote is to be submitted to CAN no later than <b>{{Date}}</b></p>
+            <p>The hard copy of the quotation should be submitted in company letterhead, duly signed, and stamped by an authorized individual and delivered to CAN in a sealed envelope addressed to "The General Manager". Alternatively, the quotation can also be submitted electronically with the document in company letterhead, duly signed and stamped by an authorized individual, scanned, and sent as an attachment in PDF format to <a href="mailto:procurement@cricketnepal.org.np">procurement@cricketnepal.org.np</a>. Please be informed that the quotation should be valid for 7 days from the date of submission.</p>
+            <h4>Note:</h4>
+            <ol>
+                <li>Please submit the quotation on the company letterhead and signed by an authorized representative.</li>
+                <li>
+                    Please refer to the Terms and Conditions below while preparing your quotation:
+                    <ol type="a">
+                        <li>Issuance of this request for quotation does not constitute an award commitment on the part of CAN, nor does it commit CAN to pay for costs incurred in the preparation and submission of this bid.</li>
+                        <li>CAN may contact bidders to confirm contact person, address, bid amount, and to confirm that the bid was submitted for this solicitation.</li>
+                        <li>Bidders must provide accurate and complete information as required by this solicitation and its attachments. Providing false information will automatically result in disqualification from the current and any future bid and/or termination of any contracted award.</li>
+                        <li>Right to select/reject: CAN, in its sole discretion, will select and negotiate with the firms that it determines to have qualified for competitive quotes and to terminate negotiations without incurring any liability.</li>
+                        <li>CAN also reserves the right to reject any or all quotes received without explanation.</li>
+                    </ol>
+                </li>
+            </ol>
+            <br />
+            <div class="signature-section">
+                <div class="signature-block">
+                    <h4>Approvers</h4>
+                    <div style="display: flex; gap: 20px;">
+                        <div>
+                            <p>Name :</p>
+                            <p>Designation :</p>
+                            <p>Requested Date :</p>
+                        </div>
+                        <div>
+                            <p>{{Approver}}</p>
+                            <p>{{ApproverRole}}</p>
+                            <p>&nbsp;{{ApprovedDate}}</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="signature-block">
+                    {{ReviewerSection}}
+                </div>
+                <div class="signature-block">
+                    <h4>Requester</h4>
+                    <div style="display: flex; gap: 20px;">
+                        <div>
+                            <p>Name :</p>
+                            <p>Designation :</p>
+                            <p>Requested Date :</p>
+                        </div>
+                        <div>
+                            <p>{{User}}</p>
+                            <p>{{Role}}</p>
+                            <p>&nbsp;{{RequestDate}}</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container page-break">
+        <div style="display: flex; justify-content: center; gap: 30px;">
+            <img src="cid:logo" alt="CAN Logo" style="width:130px;height:100px;margin-right:20px">
+            <h1 style="margin: 0 0 30px 0;">Cricket Association of Nepal<br>Mulpani-6, Kathmandu<br>Request for Proposal (RFP) Form</h1>
+        </div>
+        <h2>All Bidder Are Requested To Read This RFP and To The Instruction and Requirements</h2>
+        <h3>Section 1: Introduction</h3>
+        <p>[Insert brief description of services required]</p>
+
+        <h3>Section 2: Eligibility of Bidders</h3>
+        <p>[Description of eligibility criteria of vendors]</p>
+
+        <h3>Section 3: Scope of Work</h3>
+        <p>CAN will evaluate all proposals received in response to this RFP in accordance with the set evaluation criteria.</p>
+        <p><strong>Background:</strong><br /> [Insert overview of the program conducted by CAN. This is to help provide context to the potential bidders on the type of work being performed] <br />  [Insert general overview of the scope of work for this RFP and what CAN expects from the selected vendors]</p>
+        <p><strong>Scope of Work, Key Objectives, and Activities:</strong></p>
+        <p>[Insert, in detail, the expected scope of work, key objectives and activities of the selected bidder. This needs to be clear so that the bidders can match their qualified personnel, past performances, and anticipated costs to the work that needs to be carried out.]</p>
+        <p><strong>Deliverables:</strong> <br />[Insert as much detail as possible: anticipated activity timeline and primary deliverables (with anticipated deadlines). This will set expectations, so bidders clearly understand what the product should be, required reports/deliverables, and the timeframe in which they must complete the work.]</p>
+
+        <h3>Section 4: Proposal Instructions</h3>
+        <p>The bidder's proposal will consist of two separate documents:</p>
+        <ul>
+            <li>Part I: Technical Offer - 70%</li>
+            <li>Part II: Financial Offer - 30%</li>
+        </ul>
+        <p>The Technical Offer and the Financial Offer (together "proposal") must be submitted separately. Proposals that are incomplete or do not address these criteria may not be considered in the review process. All proposals (Technical and Financial) must be submitted with a Cover Letter which must include the following information and must be signed and stamped by the authorized representative of the bidder organization:</p>
+        <ol>
+            <li>Date of proposal submission</li>
+            <li>Name and Address of the company/organization</li>
+            <li>Contact number and email</li>
+            <li>VAT/PAN registration number</li>
+            <li>Copy of registration and renewal of the company</li>
+            <li>Copy of latest tax clearance certificate</li>
+            <li>Copy of latest audit report</li>
+        </ol>
+    </div>
+
+    <div class="container page-break">
+        <div style="display: flex; justify-content: center; gap: 30px;">
+            <img src="cid:logo" alt="CAN Logo" style="width:130px;height:100px;margin-right:20px">
+            <h1 style="margin: 0 0 30px 0;">Cricket Association of Nepal<br>Mulpani-6, Kathmandu<br>Request for Proposal (RFP) Form</h1>
+        </div>
+        <h3>Part I: Technical Offer</h3>
+        <p>The technical offer should include the following:</p>
+        <ul>
+            <li>
+                <strong>Bidders Past Performance Record/ Relevant Experience</strong> - (Maximum of 2 pages)
+                <ul>
+                    <li>Information related to bidder's past performance/ prior experience in conducting work in the country/ region similar in nature and volume of the services requested (brief description, deliverables, date, client, and more)</li>
+                </ul>
+            </li>
+            <li>
+                <strong>Technical Approach</strong> - (Maximum of 5 pages)
+                <ul>
+                    <li>
+                        The technical approach must describe the proposed approach for achieving the objectives and must address the following:
+                        <ol>
+                            <li>A brief description of the bidder's understanding of the objectives and scope of work.</li>
+                            <li>An overview as to how the bidder would propose to complete the requested services indicated in this RFP.</li>
+                        </ol>
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <strong>Team Structure Requirements</strong> - (Maximum of 3 pages, excluding CVs)
+                <ul>
+                    <li>Team Structure: Bidders must describe the structure of the team that will deliver the objectives and scope of work described in this RFP. Team structures must identify the team leader or person in-charge and other team members and the roles and responsibilities that each will have for the work to be carried out under this RFP.</li>
+                    <li>A current CV for the proposed personnel with the most recent experience and summarizing relevant experience and qualifications.</li>
+                </ul>
+            </li>
+        </ul>
+
+        <h3>Part II: Financial Offer</h3>
+        <p>As part of the Financial Offer, bidders must include a detailed budget, submitted in Microsoft Excel. Bidders are required to include and clearly mention all costs in detail, as necessary, to complete the work called for hereinafter.</p>
+        <p>A full proposal submission will include the following documents:</p>
+        <ul>
+            <li>Cover Letter</li>
+            <li>Technical Offer</li>
+            <li>Financial Offer</li>
+        </ul>
+    </div>
+</body>
+</html>

@@ -1,0 +1,93 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Attendance Report</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-size: 12pt;
+            width: 100%;
+        }
+
+        .container {
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .content {
+            text-align: left;
+            page-break-after: auto;
+        }
+
+            .content h2 {
+                text-align: center;
+                margin-bottom: 10px;
+            }
+
+            .content p {
+                margin: 5px 0;
+            }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0;
+            page-break-inside: auto;
+            table-layout: auto;
+        }
+
+        th, td {
+            padding: 6px 6px;
+            text-align: center;
+            border: 1px solid black;
+            min-width: auto;
+        }
+            th:first-child, td:first-child {
+                width: 30%;
+            }
+
+        tr {
+            page-break-inside: avoid;
+        }
+
+        .page-break {
+            page-break-before: always;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="content">
+            <div style="display: flex; justify-content: space-between; align-items: center; width: 100%; margin-bottom: 15px">
+                <h3 style="margin: 0 0 15px 0; text-align: center; flex: 1;">
+                    Vertex Special Technology Pvt. Ltd.<br>Kalika Mandir Marg, Sanepa-2, Lalitpur 44700
+                </h3>
+                <img src="cid:logo" alt="VERTEX Logo" style="width:100px;height:100px; align-self: flex-end;">
+            </div>
+            <p><b>Attendance Report Of</b></p>
+            <p>{{EmployeeName}}</p>
+            <p>From Date <strong>{{FromDate}}</strong> To Date <strong>{{ToDate}}</strong></p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Day</th>
+                        <th>Punch-In-Time</th>
+                        <th>Punch-Out-Time</th>
+                        <th>Status</th>
+                        <th>Total Hours Worked</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {{TableRows}}
+                </tbody>
+            </table>
+            <br />
+        </div>
+    </div>
+</body>
+</html>
